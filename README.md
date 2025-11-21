@@ -13,11 +13,11 @@
 
 > Execute tools from your enabled bundles directly from Claude, Cursor, and other MCP-compatible AI assistants using the Model Context Protocol.
 
-## 📦 Download
+## Download
 
 Download the MCPBundles Hub .mcpb file directly:
 
-**[⬇️ Download hub.mcpb](https://github.com/thinkchainai/mcpbundles/releases/download/hub-v1.0.0%2Bbuild.8da55d55/hub.mcpb)**
+**[Download hub.mcpb](https://github.com/thinkchainai/mcpbundles/releases/download/hub-v1.0.0%2Bbuild.8da55d55/hub.mcpb)**
 
 This `.mcpb` package contains a pre-configured MCP server proxy that connects to the MCPBundles Hub endpoint. Once installed, your AI assistant can discover and execute tools from all your enabled bundles.
 
@@ -47,20 +47,20 @@ This server is **authenticated** and tied to your MCPBundles account. It aggrega
 
 ## Features
 
-✅ **OAuth & API Key Authentication**: Secure access via OAuth login or Bearer token  
-✅ **Unified Access**: Execute tools from multiple bundles through one endpoint  
-✅ **Tool Discovery**: Search and list all tools you have access to  
-✅ **Bundle-Aware Execution**: Tools automatically use the correct credentials for each bundle  
-✅ **Readiness Checks**: Verify configuration status before executing tools
+- **OAuth & API Key Authentication**: Secure access via OAuth login or Bearer token  
+- **Unified Access**: Execute tools from multiple bundles through one endpoint  
+- **Tool Discovery**: Search and list all tools you have access to  
+- **Bundle-Aware Execution**: Tools automatically use the correct credentials for each bundle  
+- **Readiness Checks**: Verify configuration status before executing tools
 
 ## Documentation
 
 For comprehensive setup guides and usage instructions:
 
-- 📖 [Model Context Protocol Overview](https://docs.mcpbundles.com/overview/mcp)
-- 🎯 [Setting Up MCP in Cursor](https://docs.mcpbundles.com/how-to/connecting-your-ai#cursor)
-- 💻 [Setting Up MCP in Claude Desktop](https://docs.mcpbundles.com/how-to/connecting-your-ai#claude-desktop)
-- 🔧 [App-Level Tools Guide](https://docs.mcpbundles.com/how-to/app-level-tools)
+- [Model Context Protocol Overview](https://docs.mcpbundles.com/overview/mcp)
+- [Setting Up MCP in Cursor](https://docs.mcpbundles.com/how-to/connecting-your-ai#cursor)
+- [Setting Up MCP in Claude Desktop](https://docs.mcpbundles.com/how-to/connecting-your-ai#claude-desktop)
+- [App-Level Tools Guide](https://docs.mcpbundles.com/how-to/app-level-tools)
 
 ## Quick Start
 
@@ -202,10 +202,10 @@ The Hub MCP server supports two authentication methods:
    - No expiration (until revoked)
 
 Your credentials are:
-- ✅ Encrypted in transit (HTTPS/TLS)
-- ✅ Never exposed to the AI model
-- ✅ Stored securely in your MCPBundles account
-- ✅ Revocable at any time from your dashboard
+- Encrypted in transit (HTTPS/TLS)
+- Never exposed to the AI model
+- Stored securely in your MCPBundles account
+- Revocable at any time from your dashboard
 
 **Never share your API keys or include them in public repositories.**
 
@@ -245,23 +245,23 @@ https://mcp.mcpbundles.com/bundle/your-bundle-name
 
 Need help? We're here for you:
 
-- 📧 **Email**: [support@mcpbundles.com](mailto:support@mcpbundles.com)
-- 📖 **Documentation**: [docs.mcpbundles.com](https://docs.mcpbundles.com)
-- 💬 **Discord**: [Join our community](https://discord.gg/mcpbundles)
-- 🐛 **Issues**: [Open an issue](https://github.com/thinkchainai/mcpbundles/issues)
+- **Email**: [support@mcpbundles.com](mailto:support@mcpbundles.com)
+- **Documentation**: [docs.mcpbundles.com](https://docs.mcpbundles.com)
+- **Discord**: [Join our community](https://discord.gg/mcpbundles)
+- **Issues**: [Open an issue](https://github.com/thinkchainai/mcpbundles/issues)
 
 ## Related Resources
 
 ### Official Repositories
-- 🔗 [MCPBundles Package Releases](https://github.com/thinkchainai/mcpbundles) - .mcpb bundle files
-- 📚 [MCPBundles Documentation](https://github.com/thinkchainai/mcp_docs) - Full documentation
-- 🎤 [Agent Interviews MCP](https://github.com/thinkchainai/agentinterviews_mcp) - Our interview platform
+- [MCPBundles Package Releases](https://github.com/thinkchainai/mcpbundles) - .mcpb bundle files
+- [MCPBundles Documentation](https://github.com/thinkchainai/mcp_docs) - Full documentation
+- [Agent Interviews MCP](https://github.com/thinkchainai/agentinterviews_mcp) - Our interview platform
 
 ### MCP Resources
-- 🌐 [Model Context Protocol](https://modelcontextprotocol.io/) - Official MCP site
-- 🐍 [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)
-- 📘 [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)
-- 🗂️ [MCP Servers Repository](https://github.com/modelcontextprotocol/servers)
+- [Model Context Protocol](https://modelcontextprotocol.io/) - Official MCP site
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)
+- [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)
+- [MCP Servers Repository](https://github.com/modelcontextprotocol/servers)
 
 ## License
 
@@ -270,7 +270,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 <p align="center">
-  <strong>Built with ❤️ by <a href="https://thinkchain.ai">ThinkChain Inc</a></strong><br/>
+  <strong>Built by <a href="https://thinkchain.ai">ThinkChain Inc</a></strong><br/>
   <a href="https://mcpbundles.com">Website</a> • 
   <a href="https://docs.mcpbundles.com">Docs</a> • 
   <a href="https://twitter.com/mcpbundles">Twitter</a> • 
