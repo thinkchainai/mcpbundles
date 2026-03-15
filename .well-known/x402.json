@@ -1,0 +1,58 @@
+{
+  "name": "thinkchainai/mcpbundles",
+  "description": "MCP Bundles: Create custom bundles of tools and connect providers with OAuth or API keys. Use one MCP server across thousands of integrations, with programmatic tool calling and MCP UI for managing bundles and credentials.",
+  "accepts": [
+    {
+      "network": "eip155:8453",
+      "asset": "USDC",
+      "address": "YOUR_WALLET_ADDRESS"
+    }
+  ],
+  "resources": [
+    {
+      "path": "/mcpbundles_hub_list_bundles",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_list_bundles"
+    },
+    {
+      "path": "/mcpbundles_hub_get_bundle",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_get_bundle"
+    },
+    {
+      "path": "/mcpbundles_hub_create_bundle",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_create_bundle"
+    },
+    {
+      "path": "/mcpbundles_hub_list_credentials",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_list_credentials"
+    },
+    {
+      "path": "/mcpbundles_hub_add_credential",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_add_credential"
+    },
+    {
+      "path": "/mcpbundles_hub_search_providers",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_search_providers"
+    },
+    {
+      "path": "/mcpbundles_hub_list_provider_tools",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_list_provider_tools"
+    },
+    {
+      "path": "/mcpbundles_hub_get_account_info",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_get_account_info"
+    },
+    {
+      "path": "/mcpbundles_hub_get_usage_stats",
+      "price": "0.01",
+      "description": "Pay-per-call access to mcpbundles_hub_get_usage_stats"
+    }
+  ]
+}
