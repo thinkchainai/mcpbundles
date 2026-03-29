@@ -45,6 +45,10 @@ The **MCP Bundles Hub MCP Server** provides direct access to tools from all your
 
 This server is **authenticated** and tied to your MCPBundles account. It aggregates all your bundle tools into one convenient MCP server endpoint.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/thinkchainai-mcpbundles).
+
 ## Features
 
 - **OAuth & API Key Authentication**: Secure access via OAuth login or Bearer token  
