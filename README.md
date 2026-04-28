@@ -70,7 +70,7 @@ For comprehensive setup guides and usage instructions:
 - MCP-compatible client (Claude Desktop, Cursor, etc.)
 - Authentication method:
   - **OAuth** (recommended): One-click authentication in Cursor
-  - **API Key**: Get from your [dashboard](https://mcpbundles.com/dashboard) for Claude Desktop
+  - **API Key**: Get from your [dashboard](https://mcpbundles.com/w) for Claude Desktop
 
 ### Setup Methods
 
@@ -228,7 +228,7 @@ https://mcp.mcpbundles.com/bundle/your-bundle-name
 
 ### "401 Unauthorized" Error
 - Check that your access token is valid
-- Verify the token in your dashboard at [mcpbundles.com/dashboard](https://mcpbundles.com/dashboard)
+- Verify the token in your dashboard at [mcpbundles.com/w](https://mcpbundles.com/w)
 - Make sure you're using the correct environment variable name
 
 ### Tools Not Appearing
@@ -255,7 +255,7 @@ Need help? We're here for you:
 ### Official Repositories
 - [MCPBundles Package Releases](https://github.com/thinkchainai/mcpbundles) - .mcpb bundle files
 - [MCPBundles Documentation](https://github.com/thinkchainai/mcp_docs) - Full documentation
-- [Agent Interviews MCP](https://github.com/thinkchainai/agentinterviews_mcp) - Our interview platform
+
 
 ### MCP Resources
 - [Model Context Protocol](https://modelcontextprotocol.io/) - Official MCP site
