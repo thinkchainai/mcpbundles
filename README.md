@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://mcpbundles.com"><img src="https://img.shields.io/badge/MCP-Compatible-orange?style=flat&logo=ai" alt="MCP Compatible"/></a>
-  <a href="https://mcpbundles.com"><img src="https://img.shields.io/badge/Providers-500+-blue?style=flat" alt="500+ Providers"/></a>
+  <a href="https://mcpbundles.com"><img src="https://img.shields.io/badge/Providers-1500+-blue?style=flat" alt="1,500+ Providers"/></a>
   <a href="https://github.com/thinkchainai/mcpbundles/releases/latest"><img src="https://img.shields.io/badge/Download-.mcpb-success?style=flat" alt="Download .mcpb"/></a>
   <a href="https://docs.mcpbundles.com"><img src="https://img.shields.io/badge/Docs-Available-green?style=flat" alt="Documentation"/></a>
 </p>
@@ -31,7 +31,7 @@ This `.mcpb` package contains a pre-configured MCP server proxy that connects to
 2. **Connect providers** with secure OAuth or API keys once
 3. **Use one MCP URL** per bundle - all your tools instantly available
 
-With 500+ provider integrations including GitHub, Slack, Notion, Google Drive, Salesforce, Stripe, and more, MCP Bundles eliminates the complexity of MCP server management while giving your AI assistant powerful, authenticated access to the services you use every day.
+With 1,500+ provider integrations including GitHub, Slack, Notion, Google Drive, Salesforce, Stripe, and more, MCP Bundles eliminates the complexity of MCP server management while giving your AI assistant powerful, authenticated access to the services you use every day.
 
 ## What is the Hub MCP Server?
 
