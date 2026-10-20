@@ -273,6 +273,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
   <strong>Built by <a href="https://thinkchain.ai">ThinkChain Inc</a></strong><br/>
   <a href="https://mcpbundles.com">Website</a> • 
   <a href="https://docs.mcpbundles.com">Docs</a> • 
-  <a href="https://twitter.com/mcpbundles">Twitter</a> • 
-  <a href="https://reddit.com/r/mcpbundles">Reddit</a>
+  <a href="https://twitter.com/mcpbundles">Twitter</a>
 </p>
